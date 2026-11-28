@@ -12,7 +12,7 @@ Every price is shown in credits before anything is spent. New accounts get free 
 needed.
 
 This repository is the Claude plugin: a connector to the hosted AI Reels MCP server
-(`https://ai-reels-ex.fly.dev/mcp`) and the skills that teach Claude to use it. The rendering engine runs on
+(`https://aireels.co/mcp`) and the skills that teach Claude to use it. The rendering engine runs on
 AI Reels' servers.
 
 ## Install
@@ -29,11 +29,11 @@ Desktop open *Settings → Connectors* and click *Connect* next to AI Reels.
 
 **Free Claude plan**
 
-1. *Settings → Connectors → Add custom connector*, URL `https://ai-reels-ex.fly.dev/mcp`, then *Connect*.
+1. *Settings → Connectors → Add custom connector*, URL `https://aireels.co/mcp`, then *Connect*.
 2. Download the skill ZIPs from the [latest release](https://github.com/ai-reels/ai-reels-marketplace/releases/latest)
    and upload them in *Settings → Capabilities → Skills*.
 
-Step-by-step guide: https://ai-reels-ex.fly.dev/connect
+Step-by-step guide: https://aireels.co/connect
 
 ## Skills
 
@@ -61,4 +61,4 @@ Try a local server: `claude mcp add --transport http ai-reels-dev http://localho
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE). Privacy: https://ai-reels-ex.fly.dev/privacy · Terms: https://ai-reels-ex.fly.dev/terms
+Apache-2.0. See [LICENSE](LICENSE). Privacy: https://aireels.co/privacy · Terms: https://aireels.co/terms

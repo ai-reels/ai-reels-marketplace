@@ -1,9 +1,9 @@
 # ai-reels
 
-Claude plugin for [AI Reels](https://ai-reels-ex.fly.dev): vertical reels for Instagram Reels, TikTok and
+Claude plugin for [AI Reels](https://aireels.co): vertical reels for Instagram Reels, TikTok and
 YouTube Shorts from your photos.
 
-- **Connector:** `.mcp.json` points at `https://ai-reels-ex.fly.dev/mcp` (Streamable HTTP, OAuth sign-in).
+- **Connector:** `.mcp.json` points at `https://aireels.co/mcp` (Streamable HTTP, OAuth sign-in).
 - **Skills:** `ai-reels` (router), `ai-reels-setup`, `ai-reels-plan-reel`, `ai-reels-create-reel`.
 
 After installing, sign in under *Connectors* (claude.ai, Desktop) or `/mcp` (Claude Code). New

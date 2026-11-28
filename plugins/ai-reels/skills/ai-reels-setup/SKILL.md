@@ -15,23 +15,23 @@ added or isn't signed in.
 
 - **Claude Code:** the plugin adds the connector. Run `/mcp`, pick `ai-reels`, choose
   *Authenticate* and sign in in the browser. Without the plugin:
-  `claude mcp add --transport http ai-reels https://ai-reels-ex.fly.dev/mcp`.
+  `claude mcp add --transport http ai-reels https://aireels.co/mcp`.
 - **claude.ai or Claude Desktop with the plugin:** *Settings → Connectors*, click *Connect* next to
   AI Reels.
 - **Free Claude plan:** *Settings → Connectors → Add custom connector*, URL
-  `https://ai-reels-ex.fly.dev/mcp`, then *Connect*.
+  `https://aireels.co/mcp`, then *Connect*.
 
 Signing in opens AI Reels in the browser: sign in with Google (or email), then click *Allow*. A new
 account starts with free credits, no card needed.
 
-Full guide: https://ai-reels-ex.fly.dev/connect
+Full guide: https://aireels.co/connect
 
 ## Errors
 
 - **401 / not signed in / token expired:** reconnect (Claude Code: `/mcp` → `ai-reels` →
   re-authenticate; claude.ai: *Connectors* → *Disconnect* → *Connect*).
 - **"Not enough credits":** tell the user the price and balance from the error and give the top-up
-  link it contains (https://ai-reels-ex.fly.dev/credits). Don't retry until they've added credits.
+  link it contains (https://aireels.co/credits). Don't retry until they've added credits.
 - **The user disconnected Claude** in AI Reels account settings: they need to connect again.
 
 After connecting, call `get_balance` to confirm it works and show the user their credits.
