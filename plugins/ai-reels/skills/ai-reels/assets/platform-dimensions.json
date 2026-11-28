@@ -1,0 +1,25 @@
+{
+  "_note": "Upload specs for vertical short video. AI Reels renders 1080x1920 (9:16) or 1080x1080 (1:1) MP4, H.264 + AAC. Check each platform's help pages before relying on limits; they change.",
+  "instagram_reels": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "max_seconds": 180,
+    "safe_zone": "keep text out of the bottom ~20% (caption, buttons) and top ~10%",
+    "formats": ["mp4", "mov"]
+  },
+  "tiktok": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "max_seconds_upload": 600,
+    "safe_zone": "keep text out of the bottom ~20% and the right ~15% (buttons)",
+    "formats": ["mp4", "mov"]
+  },
+  "youtube_shorts": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "max_seconds": 180,
+    "safe_zone": "keep text out of the bottom ~20%",
+    "formats": ["mp4", "mov", "webm"]
+  },
+  "recommended_length_seconds": { "ad_or_promo": [8, 15], "story_or_tutorial": [15, 45] }
+}

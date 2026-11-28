@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "ai-reels": { "type": "http", "url": "https://ai-reels-ex.fly.dev/mcp" }
+  }
+}
