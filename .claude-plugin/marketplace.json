@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "AI Reels for Claude: repurpose long videos, trend formats and A/B variants for short-form video.",
-    "version": "0.2.1"
+    "version": "0.2.2"
   },
   "plugins": [
     {
       "name": "ai-reels",
       "source": "./plugins/ai-reels",
       "description": "Make reels that perform, right in Claude: cut a podcast or webinar into captioned 9:16 clips, use trend formats and hooks kept up to date on the server, and render A/B variants of hooks, covers and lengths in one go. Also turns your photos into Instagram Reels, TikTok and YouTube Shorts with captions and a brand end card. Every price is shown before anything is spent; new accounts get free credits, no card needed. After adding, sign in under Connectors (claude.ai, Desktop) or /mcp (Claude Code).",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "author": {
         "name": "AI Reels"
       },

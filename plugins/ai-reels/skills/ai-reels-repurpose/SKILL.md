@@ -5,8 +5,8 @@ description: Turn one long video (podcast, webinar, interview, talk, up to 60 mi
 
 # Repurpose a long video
 
-One recording, many reels. The tool is `repurpose_video`, called three times with the same
-`source_id`.
+One recording, many reels, with three tools that share a `source_id`: `import_video`,
+`get_source_video` and `create_clips`.
 
 ## 1. Bring the video in
 
@@ -15,13 +15,14 @@ One recording, many reels. The tool is `repurpose_video`, called three times wit
   original file.
 - Tell the user the transcript costs **1 credit per started 10 minutes** (a 45-min podcast: 5
   credits), given back if it fails.
-- `repurpose_video` with `video_url` (and a short `title`). Keep the `source_id`.
+- `import_video` with `video_url` (and a short `title`). Keep the `source_id`.
 
 ## 2. Wait for the transcript
 
-Call `repurpose_video` with `source_id` every 20–30 s. A one-hour video takes a few minutes. Tell
+Call `get_source_video` with `source_id` every 20–30 s. A one-hour video takes a few minutes. Tell
 the user what's happening; never wait inside one call. When `status` is `ready` you get the
-transcript as `[start–end] text` lines in seconds.
+transcript as `[start–end] text` lines in seconds. A long one comes in parts: while
+`transcript_continues_at` is not `null`, call again with `from_seconds` set to it.
 
 ## 3. Pick the moments
 
@@ -38,7 +39,7 @@ Show the user a short list: clip, time range, title, the opening line, why it wo
 
 ## 4. Price, confirm, render
 
-- `repurpose_video` with `source_id`, `clips` and `dry_run: true`. Each clip costs 10 credits up to
+- `create_clips` with `source_id`, `clips` and `dry_run: true`. Each clip costs 10 credits up to
   15 s, +1 per extra second (a 45-s clip: 40). Show the total and the balance; ask for a yes.
 - On yes, the same call without `dry_run`, with an `idempotency_key`.
 - `get_reel` for each `reel_id` every 15–20 s; share the `video_url` links when done.
