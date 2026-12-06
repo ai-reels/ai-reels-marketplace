@@ -10,4 +10,10 @@ After installing, sign in under *Connectors* (claude.ai, Desktop) or `/mcp` (Cla
 accounts get free credits. Every reel shows its price before anything is spent; a failed render
 gives its credits back.
 
-Support: hello@aireels.co
+Install in Claude Code:
+
+```
+/plugin install ai-reels --marketplace ai-reels/ai-reels-marketplace
+```
+
+Support: hello@aireels.co · Privacy: https://aireels.co/privacy · Terms: https://aireels.co/terms
