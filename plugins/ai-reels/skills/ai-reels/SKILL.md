@@ -37,6 +37,14 @@ prefer them over memory of earlier sessions.
 - `list_reels`: the user's reels across projects; finished ones have `video_url` (valid 7 days;
   call again for a fresh link) and `thumbnail_url`.
 
+## Reporting a problem
+
+`submit_feedback` sends a report or idea to the AI Reels team. Use it when the user wants to
+report something: a wrong result, a failed render, a tool error, a missing feature. Write the
+report in their words, show them exactly what will be sent (message, the prompt or plan if it
+matters, the `rel_`/`src_`/`prj_` id) and send only after they agree. Never include anything
+else from the conversation. Give them the `feedback_id` from the reply.
+
 ## Platforms
 
 `assets/platform-dimensions.json` has sizes, length limits and safe zones for Instagram Reels,
