@@ -1,6 +1,6 @@
 ---
 name: ai-reels
-description: Router for AI Reels (vertical 9:16 reels for Instagram Reels, TikTok and YouTube Shorts from photos or from a long video). Use for general AI Reels requests, the user's account, credits, top-ups and their reel library. When the request is one clear task, use the task skill instead - ai-reels-create-reel (reel from photos), ai-reels-repurpose (clips from a podcast or webinar), ai-reels-trends (a format that works now), ai-reels-variants (A/B test hooks, covers, lengths), ai-reels-plan-reel (script only), ai-reels-setup (connecting, signing in, out of credits). Not for editing long-form video, images without video, music or 3D.
+description: Router for AI Reels (vertical 9:16 reels for Instagram Reels, TikTok and YouTube Shorts from photos or from a long video). Use for general AI Reels requests, the user's account, credits, top-ups and their reel library. When the request is one clear task, use the task skill instead - ai-reels-create-reel (reel from photos), ai-reels-repurpose (clips from a podcast or webinar), ai-reels-edit-video (trim, reframe, subtitles, join, music, frames of an existing video), ai-reels-trends (a format that works now), ai-reels-variants (A/B test hooks, covers, lengths), ai-reels-plan-reel (script only), ai-reels-setup (connecting, signing in, out of credits). Not for generating images, music or 3D.
 ---
 
 # AI Reels
@@ -8,7 +8,8 @@ description: Router for AI Reels (vertical 9:16 reels for Instagram Reels, TikTo
 AI Reels makes short vertical videos (9:16, also 1:1) from the user's photos, with captions, a title
 and a brand end card, or cuts a long video into captioned clips, rendered on the AI Reels server to
 an MP4. What sets it apart: formats that work now (trend templates kept up to date on the server),
-A/B variants rendered in one go, and repurposing a podcast or webinar into several reels. The tools come from the `ai-reels`
+A/B variants rendered in one go, repurposing a podcast or webinar into several reels, and simple
+edits of an existing video (trim, reframe, subtitles, join, music). The tools come from the `ai-reels`
 MCP connector.
 
 ## First call
@@ -23,6 +24,7 @@ prefer them over memory of earlier sessions.
 |---|---|
 | A finished reel ("make a reel about…", photos attached) | `ai-reels-create-reel` |
 | Clips from a podcast, webinar or other long recording | `ai-reels-repurpose` |
+| Trim, reframe, subtitle or join a video they have, add music, save a frame | `ai-reels-edit-video` |
 | A reel that performs, trending formats, hook ideas | `ai-reels-trends` |
 | Several versions to test (hook, cover, length) | `ai-reels-variants` |
 | Only a script, hook or storyboard, no render yet | `ai-reels-plan-reel` |

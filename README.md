@@ -44,6 +44,7 @@ Step-by-step guide: https://aireels.co/connect
 | `ai-reels-plan-reel` | Hook, storyboard, captions before rendering (free) |
 | `ai-reels-create-reel` | A finished reel, from photos to MP4 |
 | `ai-reels-repurpose` | Captioned clips from a podcast, webinar or long video |
+| `ai-reels-edit-video` | Trim, reframe, subtitles, join clips, music, still frames |
 | `ai-reels-trends` | A reel in a format that works now |
 | `ai-reels-variants` | A/B variants of hooks, covers and lengths |
 
