@@ -7,6 +7,8 @@ Short-form video that performs, right in Claude:
 - **A/B variants**: render 2–4 versions of a reel (hook, cover, length) in one go.
 - **Reels from photos** for Instagram Reels, TikTok and YouTube Shorts, with captions and a brand
   end card.
+- **Quick edits** of a video you have: trim, reframe to 9:16, burn in subtitles, join clips, add
+  music, save still frames (1 credit per edit, frames free).
 
 Every price is shown in credits before anything is spent. New accounts get free credits; no card
 needed.
