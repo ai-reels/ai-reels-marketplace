@@ -1,19 +1,18 @@
 {
   "name": "ai-reels-marketplace",
   "owner": {
-    "name": "AI Reels",
-    "email": "hello@aireels.co"
+    "name": "AI Reels"
   },
   "metadata": {
     "description": "AI Reels for Claude: repurpose long videos, trend formats, A/B variants and quick video edits for short-form video.",
-    "version": "0.2.7"
+    "version": "0.2.8"
   },
   "plugins": [
     {
       "name": "ai-reels",
       "source": "./plugins/ai-reels",
-      "description": "Make reels that perform, right in Claude: cut a podcast or webinar into captioned 9:16 clips, use proven trend formats and hooks, and render A/B variants of hooks, covers and lengths in one go. Also turns your photos into Instagram Reels, TikTok and YouTube Shorts with captions and a brand end card. Edits videos you already have, too: trim, reframe to 9:16, burn in subtitles, join clips, add music or save still frames. Every price is shown before anything is spent; new accounts get free credits, no card needed. After adding, sign in under Connectors (claude.ai, Desktop) or /mcp (Claude Code).",
-      "version": "0.2.7",
+      "description": "Make reels that perform, right in Claude: cut a podcast or webinar into captioned 9:16 clips, use proven trend formats and hooks, and render A/B variants of hooks, covers and lengths in one go. Also turns your photos into Instagram Reels, TikTok and YouTube Shorts with captions and a brand end card. Edits videos you already have, too: trim, reframe to 9:16, burn in subtitles, join clips, add music or save still frames. Every price is shown before anything is spent; new accounts get free credits, no card needed. After adding, sign in to the AI Reels connector in Claude's connector settings.",
+      "version": "0.2.8",
       "author": {
         "name": "AI Reels"
       },
