@@ -13,20 +13,19 @@ added or isn't signed in.
 
 ## Connect
 
-- **Claude Code:** the plugin adds the connector. Open the list of MCP servers, pick `ai-reels`,
-  choose *Authenticate* and sign in in the browser.
-- **claude.ai or Claude Desktop:** *Settings → Connectors*, click *Connect* next to AI Reels.
+- **Claude Code:** the plugin adds the connector. Open the list of MCP servers, pick `ai-reels`
+  and choose *Authenticate*.
+- **Claude on the web or Claude Desktop:** *Settings → Connectors*, click *Connect* next to AI Reels.
 
-Signing in opens AI Reels in the browser: sign in with Google (or email), then click *Allow*. A new
-account starts with free credits, no card needed. The AI Reels website has a full connection
-guide on its Connect page.
+Signing in opens the AI Reels sign-in page: sign in with Google (or email), then click *Allow*. A
+new account starts with free credits, no card needed.
 
 ## Errors
 
 - **401 / not signed in / token expired:** reconnect (Claude Code: the MCP server list →
-  `ai-reels` → re-authenticate; claude.ai: *Connectors* → *Disconnect* → *Connect*).
-- **"Not enough credits":** tell the user the price and balance from the error and give the top-up
-  link it contains. Don't retry until they've added credits.
+  `ai-reels` → re-authenticate; Claude on the web: *Connectors* → *Disconnect* → *Connect*).
+- **"Not enough credits":** tell the user the price and balance from the error and say where to add
+  credits, as the error does. Don't retry until they've added credits.
 - **The user disconnected Claude** in AI Reels account settings: they need to connect again.
 
 After connecting, call `get_balance` to confirm it works and show the user their credits.
