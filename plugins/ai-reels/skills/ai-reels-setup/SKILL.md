@@ -7,7 +7,7 @@ description: Connect AI Reels to Claude and get it working - first run, signing 
 
 ## Are the tools there?
 
-The AI Reels tools are `find_workflows`, `create_project`, `add_assets`, `create_reel`, `get_reel`,
+The AI Reels tools are `create_project`, `add_assets`, `create_reel`, `get_reel`,
 `get_balance` and others from the `ai-reels` connector. If none are available, the connector isn't
 added or isn't signed in.
 

@@ -3,7 +3,7 @@
 Short-form video that performs, right in Claude:
 
 - **Repurpose** a podcast, webinar or talk (up to 60 min) into several captioned 9:16 clips.
-- **Trend formats**: hooks and structures that work now, kept up to date on the server.
+- **Trend formats**: proven hooks and scene structures for short-form video.
 - **A/B variants**: render 2–4 versions of a reel (hook, cover, length) in one go.
 - **Reels from photos** for Instagram Reels, TikTok and YouTube Shorts, with captions and a brand
   end card.

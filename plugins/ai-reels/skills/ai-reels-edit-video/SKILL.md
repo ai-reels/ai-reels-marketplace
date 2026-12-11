@@ -6,8 +6,8 @@ description: Edit a video the user already has with AI Reels - trim it, reframe 
 # Edit a video
 
 Five tools edit a video the user already has, with no AI generation involved: `trim_video`, `scale_video`,
-`add_subtitles`, `merge_media` and `extract_frames`. For the current limits, `get_workflow` with
-`edit-video` has the server's version of these steps.
+`add_subtitles`, `merge_media` and `extract_frames`. Each tool's description gives its current
+limits.
 
 ## 1. Find the video
 
