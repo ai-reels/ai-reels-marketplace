@@ -1,6 +1,6 @@
 {
   "name": "ai-reels",
-  "version": "0.2.9",
+  "version": "0.2.10",
   "description": "Short-form video that performs: repurpose podcasts and webinars into captioned clips, trend formats and hooks, A/B variants, reels from your photos, and quick edits of videos you have (trim, reframe to 9:16, subtitles, join clips, music, still frames) for Instagram Reels, TikTok and YouTube Shorts.",
   "author": {
     "name": "AI Reels"
