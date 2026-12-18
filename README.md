@@ -7,11 +7,14 @@ Short-form video that performs, right in Claude:
 - **A/B variants**: render 2–4 versions of a reel (hook, cover, length) in one go.
 - **Reels from photos** for Instagram Reels, TikTok and YouTube Shorts, with captions and a brand
   end card.
-- **Quick edits** of a video you have: trim, reframe to 9:16, burn in subtitles, join clips, add
-  music, save still frames (1 credit per edit, frames free).
+- **Quick edits** of a video you have: trim, cut and reorder, reframe to 9:16, burn in subtitles,
+  join clips, add music, clean up sound and colour, add a logo, save still frames (1 credit per edit, frames free).
 
 Every price is shown in credits before anything is spent. New accounts get free credits; no card
 needed.
+
+The connector is listed in Claude's connector directory:
+[claude.ai/directory/ai-reels](https://claude.ai/directory/ai-reels).
 
 This repository is the Claude plugin: a connector to the hosted AI Reels MCP server
 (`https://aireels.co/mcp`) and the skills that teach Claude to use it. The rendering engine runs on
@@ -31,11 +34,30 @@ Desktop open *Settings → Connectors* and click *Connect* next to AI Reels.
 
 **Free Claude plan**
 
-1. *Settings → Connectors → Add custom connector*, URL `https://aireels.co/mcp`, then *Connect*.
+1. Open [AI Reels in Claude's connector directory](https://claude.ai/directory/ai-reels) and click
+   *Connect* (or *Settings → Connectors → Add custom connector*, URL `https://aireels.co/mcp`).
 2. Download the skill ZIPs from the [latest release](https://github.com/ai-reels/ai-reels-marketplace/releases/latest)
    and upload them in *Settings → Capabilities → Skills*.
 
 Step-by-step guide: https://aireels.co/connect
+
+**Other MCP clients**
+
+Any client that supports remote MCP servers with OAuth (Streamable HTTP, OAuth 2.1 with PKCE and
+dynamic client registration):
+
+```json
+{
+  "mcpServers": {
+    "ai-reels": { "type": "http", "url": "https://aireels.co/mcp" }
+  }
+}
+```
+
+Clients without remote servers can go through `mcp-remote`:
+`npx -y mcp-remote https://aireels.co/mcp`. Cursor, Grok Build and Codex have their own plugin:
+[ai-reels/ai-reels-plugins](https://github.com/ai-reels/ai-reels-plugins). Developer reference:
+https://aireels.co/docs/mcp
 
 ## Skills
 
@@ -46,7 +68,7 @@ Step-by-step guide: https://aireels.co/connect
 | `ai-reels-plan-reel` | Hook, storyboard, captions before rendering (free) |
 | `ai-reels-create-reel` | A finished reel, from photos to MP4 |
 | `ai-reels-repurpose` | Captioned clips from a podcast, webinar or long video |
-| `ai-reels-edit-video` | Trim, reframe, subtitles, join clips, music, still frames |
+| `ai-reels-edit-video` | Trim, cut and reorder, reframe, subtitles, join clips, music, cleaner sound and colour, logo, still frames |
 | `ai-reels-trends` | A reel in a format that works now |
 | `ai-reels-variants` | A/B variants of hooks, covers and lengths |
 
