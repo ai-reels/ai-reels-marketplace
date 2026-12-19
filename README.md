@@ -56,7 +56,8 @@ dynamic client registration):
 
 Clients without remote servers can go through `mcp-remote`:
 `npx -y mcp-remote https://aireels.co/mcp`. Cursor, Grok Build and Codex have their own plugin:
-[ai-reels/ai-reels-plugins](https://github.com/ai-reels/ai-reels-plugins). Developer reference:
+[ai-reels/ai-reels-plugins](https://github.com/ai-reels/ai-reels-plugins). Setup notes for AI
+agents (Cline and others): [llms-install.md](llms-install.md). Developer reference:
 https://aireels.co/docs/mcp
 
 ## Skills
