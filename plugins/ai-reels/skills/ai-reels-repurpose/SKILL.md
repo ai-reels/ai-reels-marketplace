@@ -39,8 +39,8 @@ Show the user a short list: clip, time range, title, the opening line, why it wo
 
 ## 4. Price, confirm, render
 
-- `create_clips` with `source_id`, `clips` and `dry_run: true`. Each clip costs 10 credits up to
-  15 s, +1 per extra second (a 45-s clip: 40). Show the total and the balance; ask for a yes.
+- `create_clips` with `source_id`, `clips` and `dry_run: true`. Each clip costs 3 credits up to
+  15 s, +1 per started 15 s beyond (a 45-s clip: 5). Show the total and the balance; ask for a yes.
 - On yes, the same call without `dry_run`, with an `idempotency_key`.
 - `get_reel` for each `reel_id` every 15–20 s; share the `video_url` links when done.
 
