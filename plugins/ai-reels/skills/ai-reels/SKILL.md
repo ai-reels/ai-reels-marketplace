@@ -1,6 +1,6 @@
 ---
 name: ai-reels
-description: Router for AI Reels (vertical 9:16 reels for Instagram Reels, TikTok and YouTube Shorts from photos or from a long video). Use for general AI Reels requests, the user's account, credits, top-ups and their reel library. When the request is one clear task, use the task skill instead - ai-reels-create-reel (reel from photos), ai-reels-repurpose (clips from a podcast or webinar), ai-reels-edit-video (trim, cut and reorder, reframe, subtitles, join, music, cleaner sound and colour, logo, frames of an existing video), ai-reels-trends (a format that works now), ai-reels-variants (A/B test hooks, covers, lengths), ai-reels-plan-reel (script only), ai-reels-setup (connecting, signing in, out of credits). Not for generating images, music or 3D.
+description: Router for AI Reels (vertical 9:16 reels for Instagram Reels, TikTok and YouTube Shorts from photos or from a long video). Use for general AI Reels requests, the user's account, credits, top-ups, their reel library, and feedback or a bug report for the AI Reels team. When the request is one clear task, use the task skill instead - ai-reels-create-reel (reel from photos), ai-reels-repurpose (clips from a podcast or webinar), ai-reels-edit-video (trim, cut and reorder, reframe, subtitles, join, music, cleaner sound and colour, logo, frames of an existing video), ai-reels-trends (a format that works now), ai-reels-variants (A/B test hooks, covers, lengths), ai-reels-plan-reel (script only), ai-reels-setup (connecting, signing in, out of credits). Not for generating images, music or 3D.
 ---
 
 # AI Reels
@@ -47,6 +47,15 @@ report something: a wrong result, a failed render, a tool error, a missing featu
 report in their words, show them exactly what will be sent (message, the prompt or plan if it
 matters, the `rel_`/`src_`/`prj_` id) and send only after they agree. Never include anything
 else from the conversation. Give them the `feedback_id` from the reply.
+
+"Feedback" plus a few words in the chat is enough, praise too: don't make them fill in a form or
+ask for more than one missing detail. If the remark is about their video ("captions too small"),
+offer to fix it first, then to pass it on.
+
+When `get_reel` returns `feedback_invite: true`, end the message with the video link with one short
+sentence: if they'd change anything or something was annoying, they can tell you here, now or any
+time later, and you can pass it on to the AI Reels team. No rating scale. If they don't answer it,
+don't bring it up again. Without that field, or when it is `false`, don't ask.
 
 ## Platforms
 
