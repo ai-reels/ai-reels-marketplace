@@ -44,6 +44,8 @@ For a tour ("walk me through what it can do"), or a new user who doesn't know wh
    A/B variants.
 4. AI images and video: these tools don't make them. When the reply has `ai_generation`, say that a
    separate plugin does, and give each skill in it with its address.
+5. The links from the end of the `get_balance` reply, all of them, also when the user already has
+   the plugin.
 
 End with one question: whether to make that first reel. Offer it as an example they can copy.
 
