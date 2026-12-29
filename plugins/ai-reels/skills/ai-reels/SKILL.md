@@ -33,6 +33,20 @@ the steps and rules in these skills apply. Limits and prices come from the tool 
 | Credits, balance, prices | `get_balance` (below) |
 | Earlier reels, a download link again | `list_reels` |
 
+## "What can it do?"
+
+For a tour ("walk me through what it can do"), or a new user who doesn't know where to start, call `get_balance` first. Then keep it short:
+
+1. Their credits, and what a reel costs.
+2. One thing to make now. When `first_reel` offers sample pictures, suggest a trial reel from them:
+   it needs nothing from the user. Otherwise suggest a reel from their photos.
+3. The rest in a few lines: clips from a long recording, edits of a video they have, trend formats,
+   A/B variants.
+4. AI images and video: these tools don't make them. When the reply has `ai_generation`, say that a
+   separate plugin does, and give each skill in it with its address.
+
+End with one question: whether to make that first reel. Offer it as an example they can copy.
+
 ## Account and library
 
 - `get_balance`: credits, the cost table and the last changes. Quote prices from it, not from memory.
