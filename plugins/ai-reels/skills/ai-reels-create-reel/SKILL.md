@@ -18,6 +18,8 @@ Work like an editor: look at the material, propose, confirm the price, render, i
    blurry shots. Photos are referred to by number (`asset: 3`).
 5. **Plan.** 4–8 scenes, hook first (see `ai-reels-plan-reel` for the rules). Captions in the
    user's language, no emoji or hashtags, never invented facts.
+   Pictures that must be seen whole (boards, diagrams, charts, screenshots, text) get
+   `"framing": "fit"` in their scenes: nothing is cut off and nothing zooms.
 6. **Price.** `create_reel` with `dry_run: true`. Show a compact storyboard, the length, the price
    in credits and the balance. Ask for a yes. Never skip this.
 7. **Render.** On yes, `create_reel` without `dry_run` and with an `idempotency_key` (any unique
