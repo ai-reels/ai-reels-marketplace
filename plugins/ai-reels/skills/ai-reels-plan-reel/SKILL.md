@@ -36,4 +36,5 @@ Use only facts the user gave. If the hook needs a price or date you don't have, 
 ## Next
 
 Every scene except text scenes needs a photo. List which photos are needed. When the user approves
-and has the photos, continue with `ai-reels-create-reel`.
+and has the photos, continue with `ai-reels-create-reel`. If they have no photos and want the shots
+made with AI, see "AI images and video" in the `ai-reels` skill.

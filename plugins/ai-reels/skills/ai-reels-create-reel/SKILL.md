@@ -10,7 +10,9 @@ Work like an editor: look at the material, propose, confirm the price, render, i
 ## Steps
 
 1. **Material.** Photos the user attached, or public image links. Ask for what's missing (photos,
-   purpose, facts) in one short message.
+   purpose, facts) in one short message. No photos at all: offer the sample pictures from
+   `list_library` for a trial reel, and when a tool reply has `ai_generation`, also say that AI
+   images and video from a description come from a separate plugin, with the address given there.
 2. **Project.** `create_project` with a short name and a template (`list_templates` if unsure;
    `promo` for a sale or offer, `slideshow` otherwise).
 3. **Photos.** `add_assets` with all photos (`url` or `base64`). Tell the user about skipped items.

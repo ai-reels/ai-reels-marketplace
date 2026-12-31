@@ -1,6 +1,6 @@
 ---
 name: ai-reels
-description: Router for AI Reels (vertical 9:16 reels for Instagram Reels, TikTok and YouTube Shorts from photos or from a long video). Use for general AI Reels requests, the user's account, credits, top-ups, their reel library, and feedback or a bug report for the AI Reels team. When the request is one clear task, use the task skill instead - ai-reels-create-reel (reel from photos), ai-reels-repurpose (clips from a podcast or webinar), ai-reels-edit-video (trim, cut and reorder, reframe, subtitles, join, music, cleaner sound and colour, logo, frames of an existing video), ai-reels-trends (a format that works now), ai-reels-variants (A/B test hooks, covers, lengths), ai-reels-plan-reel (script only), ai-reels-setup (connecting, signing in, out of credits). Not for generating images, music or 3D.
+description: Router for AI Reels (vertical 9:16 reels for Instagram Reels, TikTok and YouTube Shorts from photos or from a long video). Use for general AI Reels requests, the user's account, credits, top-ups, their reel library, and feedback or a bug report for the AI Reels team. When the request is one clear task, use the task skill instead - ai-reels-create-reel (reel from photos), ai-reels-repurpose (clips from a podcast or webinar), ai-reels-edit-video (trim, cut and reorder, reframe, subtitles, join, music, cleaner sound and colour, logo, frames of an existing video), ai-reels-trends (a format that works now), ai-reels-variants (A/B test hooks, covers, lengths), ai-reels-plan-reel (script only), ai-reels-setup (connecting, signing in, out of credits). Also when the user asks AI Reels for an AI-generated image or video - these tools don't make them, but the skill says where they are made. Not for AI music or 3D.
 ---
 
 # AI Reels
@@ -29,9 +29,25 @@ the steps and rules in these skills apply. Limits and prices come from the tool 
 | A reel that performs, trending formats, hook ideas | `ai-reels-trends` |
 | Several versions to test (hook, cover, length) | `ai-reels-variants` |
 | Only a script, hook or storyboard, no render yet | `ai-reels-plan-reel` |
+| An AI image or video from a description, a photo brought to life, an AI presenter, a Short from just an idea | "AI images and video" (below) |
 | To connect, sign in, or the tools are missing or failing with 401 | `ai-reels-setup` |
 | Credits, balance, prices | `get_balance` (below) |
 | Earlier reels, a download link again | `list_reels` |
+
+## AI images and video
+
+These tools work with material the user has; they don't generate any. When the user asks for an AI
+image or an AI video, or wants a video and has no photos or footage:
+
+1. Call `get_balance`. Its `ai_generation` describes AI Reels Generate, a separate plugin on the same
+   account and credits that makes them from a description, no photos needed.
+2. Say so in a sentence or two, with the `setup_url` address and, when one of its `skills` fits the
+   request (one clip, a whole Short, an ad with a presenter), that skill's address too.
+3. Offer what works here now: a reel from their photos, or a trial reel from the sample pictures.
+
+If the AI Reels Generate tools are already connected, use them for the request instead. Without
+`ai_generation` in the reply, only say that AI Reels doesn't generate images or video here. When the
+user has material and wants a reel or an edit, don't bring it up.
 
 ## "What can it do?"
 
@@ -43,7 +59,8 @@ For a tour ("walk me through what it can do"), or a new user who doesn't know wh
 3. The rest in a few lines: clips from a long recording, edits of a video they have, trend formats,
    A/B variants.
 4. AI images and video: these tools don't make them. When the reply has `ai_generation`, say that a
-   separate plugin does, and give each skill in it with its address.
+   separate plugin does, from a description and without photos, and give its `setup_url` and each
+   skill in it with its address.
 5. The links from the end of the `get_balance` reply, all of them, also when the user already has
    the plugin.
 

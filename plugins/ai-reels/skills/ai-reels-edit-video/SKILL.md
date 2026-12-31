@@ -25,7 +25,7 @@ Every tool takes `video` as one of:
 | A shorter part | `trim_video` | `start`, `end` in seconds |
 | Several moments of one video, in any order, faster or slower | `cut_video` | `parts` `[{start, end, speed}]` in playing order, `speed` 0.5–2 (default 1); `transition` `cut` (default) or `fade` |
 | Vertical, square or another ratio | `scale_video` | `ratio`; `mode` `blur` (whole frame over a blurred copy, safe default), `crop` (fills the frame; one person in the middle), `fit` (black bars) |
-| Subtitles | `add_subtitles` | `captions` `[{start, end, text}]`, or `from_transcript: true` for a `src_…` up to 10 min; `position` `bottom`/`middle`/`top` |
+| Subtitles | `add_subtitles` | `captions` `[{start, end, text}]`, or `from_transcript: true` for a `src_…`; videos up to 15 s for now; `position` `bottom`/`middle`/`top` |
 | Clips joined, music added | `merge_media` | `videos` in order; `audio` (link to .mp3/.m4a/.wav or a `rel_`/`src_`), `audio_mode` `mix` or `replace`, `audio_volume` 0–2 |
 | Clearer sound, fresher picture | `polish_video` | `sound` `clean` (speech with background noise, default), `level` (music, or only too quiet) or `keep`; `look` `natural` (default), `vivid`, `warm` or `keep`. Videos up to 3 min |
 | Their logo on the video | `add_logo` | `logo` as an `ast_…` from `list_library` or a direct link to the image (left out: the brand kit's logo); `position` (default `top-right`), `size` 5–50 (% of the width, default 18), `opacity` |
